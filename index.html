@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexora Dev | Diseño y Desarrollo Web</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/project-cards.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
     <nav class="navbar">
@@ -18,14 +20,16 @@
                 </button>
 
                 <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
                     <li><a href="#servicios">Servicios</a></li>
                     <li><a href="#sobre">Sobre mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
                     <li><a href="#contacto" class="nav-cta">Contacto</a></li>
                 </ul>
 
             </div>
         </nav>
-    <header class="banner reveal">  
+    <header class="banner reveal"  id="inicio">  
         <div class="container">
             <h1>Diseño y desarrollo web hecho como corresponde.</h1>
             <p>
@@ -41,8 +45,8 @@
 
     <section class="value reveal">
         <div class="container">
-            <p>Muchas páginas se ven bien, pero están mal hechas. Código desordenado, diseño poco claro y sitios que no convierten.</p>
-            <p>En <strong>Nexora Dev</strong> transformo webs mal armadas en herramientas reales para tu negocio, o creo tu sitio desde cero con buenas prácticas, diseño moderno y foco en resultados.</p>
+            <p>A veces una web puede verse atractiva, pero no estar bien pensada: código desordenado, experiencia poco clara o cero enfoque en convertir visitantes en clientes.</p>
+            <p>En <strong>Nexora Dev</strong> optimizo y reconstruyo sitios web para convertirlos en verdaderas herramientas de negocio, o desarrollo tu web desde cero con buenas prácticas, diseño moderno y foco en resultados.</p>
         </div>
     </section>
 
@@ -92,6 +96,27 @@
             </div>
         </div>
     </section>
+
+    <section class="projects" id="proyectos">
+        <h2>Proyectos</h2>
+        <p class="projects-subtitle">Algunos desarrollos y experimentos que forman parte de Nexora Dev</p>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Hotel Arenales</h3>
+                <p>Sitio web responsive para hotel, con enfoque en experiencia y conversión.</p>
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                </div>
+
+                <a href="https://nachopepo.github.io/hotel-arenales-web/" target="_blank" class="btn-github">Ver proyecto</a>
+            </div>
+            <!-- duplicar card por proyectop -->
+        </div>
+    </section>
+
 
     <section class="cta reveal" id="contacto">
         <div class="container">
